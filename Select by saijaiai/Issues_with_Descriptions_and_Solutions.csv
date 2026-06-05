@@ -1,0 +1,34 @@
+Issue,Issue Description,Proposed Solution
+Influencer Sharing,Influencers create and share trip templates with some parts locked for commission.,Provide intuitive UI/UX to create trip templates with clear tagging of immutable items. Validate items via internal catalog or affiliate API.
+Follower Planning & Booking,Followers use or customize shared trip templates to plan and book trips.,Use real-time availability APIs for dynamic trip customization. Show availability before allowing customization.
+Content Monetization,Influencers earn commissions from bookings made through their shared templates.,Clearly show which items are monetized. Use transparent commission indicators for users.
+Social Proof and Engagement,"Users interact with, rate, remix, and reshare templates, creating engagement loops.","Enable ratings, comments, and 'remix counts' to promote quality templates. Use moderation tools to prevent abuse."
+Overlocking by Influencers,Influencers mark too many items as immutable to maximize commissions.,Limit number or percentage of immutable items per template. Use system validation and UI warnings to enforce.
+Misleading Content,Templates contain low-quality or deceptive recommendations to earn commissions.,Add content moderation (AI + human). Penalize low-rated or high refund templates. Enable user reports and auto-review.
+Inconsistent Availability,Immutable items like hotels or tours may be unavailable when users try to book.,Sync availability regularly with booking partners. Mark items as 'limited availability' and suggest auto-alternatives.
+Duplicate Templates,Users or bots create identical or near-identical templates to game visibility.,Implement content similarity detection using NLP or hash techniques. Block low-effort clones or require meaningful change.
+Low-Effort Templates,"Creators spam the platform with poor-quality, generic templates for quick profit.","Gamify quality through verified user reviews, usage stats, and quality badges. De-rank spammy templates in feed."
+Commission Gaming via Friends/Alts,Influencers use fake accounts to trigger commission payouts.,"Implement anti-fraud engine with IP/device tracking, behavioral heuristics, and affiliate validation checks."
+Affiliate Abuse / Click Fraud,Clicks or bookings are faked or simulated to game affiliate commissions.,"Use CAPTCHAs, click throttling, and fraud monitoring (e.g., by Stripe Radar or affiliate platform signals)."
+Fake Reviews or Ratings,Users post fake reviews to boost template credibility or visibility.,Only allow verified bookers to review. Use NLP-based sentiment analysis and anomaly detection for fake reviews.
+Malware or Phishing Links,Influencers add malicious or phishing links into templates.,"Disallow freeform external URLs unless whitelisted. Auto-scan all links via a secure link scanner (e.g., Google Safe Browsing)."
+Fake Travel Templates,Users post fabricated trips with no real experience or value.,Enable influencer verification and use ML to flag unrealistic or suspicious content patterns.
+Marketplace Hijacking,A group floods the platform with templates to dominate visibility.,Introduce template diversity weighting in ranking. Limit uploads per day and include originality scores.
+Inappropriate Content Embedding,"Users embed adult, illegal, or politically sensitive content.","Use moderation AI (e.g., Google Vision + NLP) and a human review queue. Require influencer identity verification."
+Overbooking & Customer Disputes,Immutable items may result in booking failures or user disputes.,Add real-time booking API validation and fallback options. Notify users immediately of booking conflicts.
+Improper Data Isolation,Users access templates they shouldn't by tampering with template IDs.,Implement strict role-based access and scoped tokens. Audit logs for unauthorized access. Sanitize all template inputs.
+Template Injection Attacks,Unsanitized input allows scripts or malicious content in templates.,Sanitize all user inputs using strict HTML and JS sanitizers. CSP headers on frontend.
+Improper Affiliate Tracking,Affiliate links can be hijacked or misattributed.,Tokenize all affiliate links with per-session salted keys. Expire unused tokens quickly.
+False Advertising,Templates contain exaggerated or false claims about destinations.,Require claim substantiation for superlatives. Auto-flag aggressive marketing language. Enable user reporting.
+Violation of Affiliate Terms,Templates or links break travel providers’ affiliate policies.,Build dedicated affiliate relationship or check partner policy compliance. Auto-validate links before publishing.
+IP Infringement,Templates use copyrighted media without permission.,"Use reverse image search APIs (e.g., Google Vision) to detect stolen content. Require influencers to affirm content ownership."
+GDPR/CCPA Compliance,Platform mishandles user data under data privacy laws.,"Ensure clear opt-in flows, delete account/data features, and data processing disclosures. Use DPO or legal counsel."
+Immutable Data Corruption,Immutable items can be unintentionally or maliciously modified.,Checksum and audit logs for immutable blocks. Alert on unauthorized change attempts.
+Localization Issues,Templates or immutable items are not adapted to user's locale or language.,Require locale metadata for templates. Fallback to local equivalents or translated content when applicable.
+Broken Links or Deprecated Providers,Affiliate links expire or third-party services become unavailable.,Regularly crawl and validate outbound links. Flag templates with broken links for update/removal.
+Dark Pattern Monetization,UX is designed to manipulate users into clicking or buying.,Run UX audits for dark patterns. Maintain ethical design standards and provide user transparency.
+FOMO Triggers,Templates exploit fear-of-missing-out psychology unethically.,Enforce content tone guidelines and flag emotional manipulation. Provide booking disclaimers.
+Copycat Exploitation,Users clone popular templates with minor changes to steal credit.,Enable template attribution and enforce remix credits. Detect clones using similarity scores.
+Platform Dependency on Top Influencers,Overreliance on a few creators risks platform collapse.,Promote smaller creators via algorithmic fairness. Cap visibility concentration.
+Monetization Model Exploitation,Creators push high-commission but low-value offerings.,Normalize commission incentives to align with user value. Adjust visibility ranking based on value-to-user.
+Lack of Trust in the 'Immutable' Concept,Users lose confidence in locked items as unbiased recommendations.,Visually distinguish immutable items and explain rationale. Allow users to vote on perceived fairness.
